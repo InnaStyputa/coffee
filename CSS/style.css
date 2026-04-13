@@ -34,18 +34,17 @@ h1 {
     padding-top: 133px;
 }
 
-.main > ul {
-    list-style: none;
+.main > table {
     padding: 0;
 }
 
-.main li {
+.main td {
     margin: 100px 0;
     border-bottom: 1px solid #e4bb97;
     padding-bottom: 60px;
 }
 
-.main li > h2 {
+.main td > h2 {
     font-size: 28px;
     font-weight: 700;
     background-color: #aa8eb8;
@@ -53,7 +52,7 @@ h1 {
     text-transform: uppercase;
 }
 
-.main li > p {
+.main td > p {
     color: #454; /* #445544 */
     font-weight: 500;
     padding: 0 10px;
@@ -62,7 +61,7 @@ h1 {
     line-height: 1.5;
 }
 
-.main li > a {
+.main td > a {
     text-decoration: none;
     color: #214e34;
     font-weight: 600;
